@@ -94,6 +94,7 @@ Derive reusable behavioral principles, heuristics, and action–effect knowledge
 - (*Findings of ACL 2026*) **ReMe**mber Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution. [[Paper](https://aclanthology.org/2026.findings-acl.829/)] [[Code](https://github.com/agentscope-ai/ReMe)]
 - (*arXiv 2026*) **SWE-Exp**: Experience-Driven Software Issue Resolution. [[Paper](https://arxiv.org/abs/2507.23361)] [[Code](https://github.com/YerbaPage/SWE-Exp)]
 - (*ACL 2026*) **NEMORI** — What Deserves Memory: Adaptive Memory Distillation for LLM Agents. [[Paper](https://aclanthology.org/2026.acl-long.1607/)] [[Code](https://github.com/nemori-ai/nemori)]
+- (*arXiv 2026*) **MixUA** — Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction. [[Paper](https://arxiv.org/abs/2611.10439)]
 - (*CHI 2025*) **AppAgent**: Multimodal agents as smartphone users. [[Paper](https://arxiv.org/abs/2312.13771)] [[Code](https://github.com/TencentQQGYLab/AppAgent)]
 - (*ACL 2025*) **GUI-explorer**: Autonomous Exploration and Mining of Transition-Aware Knowledge for GUI Agent. [[Paper](https://aclanthology.org/2025.acl-long.282/)] [[Code](https://github.com/iLearn-Lab/ACL25-GUI-explorer)]
 - (*NeurIPS 2024*) **AutoGuide**: Automated Generation and Selection of Context-Aware Guidelines for Large Language Model Agents. [[Paper](https://doi.org/10.52202/079017-3811)]
